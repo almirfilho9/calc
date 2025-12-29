@@ -9,13 +9,13 @@ explorer.exe index.html
 ## Instalação
 
 ```bash
-Não
+Não é necessário.
 ```
 
 ## Tecnologias utilizadas
 
 - HTML
-- CSC
+- CSS
 - JS
 
 ## Contribuição
